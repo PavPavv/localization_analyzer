@@ -1,0 +1,34 @@
+{
+  "request-number": "Request number",
+  "registration-request-number": "Registration request number",
+  "create-date": "Date of creation",
+  "request-state": "Request state",
+  "logo": "Logo",
+  "full-name": "Organization name",
+  "short-name": "Short name",
+  "org-type": "Organization type",
+  "total-requests": "Registration requests",
+  "total-requests-short": "Requests",
+
+  "state-pending": "Pending",
+  "state-approved": "Approved",
+
+  "approval-mark": "Presence of approval mark",
+  "approval-mark-all": "All",
+  "approval-mark-auto": "Only auto approved",
+  "approval-mark-manual": "Only manually approved",
+
+  "no-one-registration-request-found": "No one registration request found",
+  "registration-request": "Registration request",
+  "state": "State",
+  "reject-reason": "Reject reason",
+  "full-org-name": "Full name",
+  "reject": "Reject",
+  "approve": "Approve",
+  "fill-reason": "Fill reason",
+  "request-reject-reason": "Reject reason",
+  "reject-request": "Reject request",
+  "by-state": "By state",
+  "by-date": "By date",
+  "by-country": "By country"
+}

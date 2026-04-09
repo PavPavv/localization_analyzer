@@ -1,0 +1,35 @@
+{
+  "request-number": "Номер заявки",
+  "registration-request-number": "Номер заявки на регистрацию",
+  "create-date": "Дата создания",
+  "request-state": "Состояние заявки",
+  "logo": "Логотип",
+  "full-name": "Наименование организации",
+  "short-name": "Сокр. наименование",
+  "org-type": "Тип организации",
+  "total-requests": "Заявок на регистрацию",
+  "total-requests-short": "Заявок",
+
+  "state-pending": "На утверждении",
+  "state-approved": "Утверждена",
+
+  "approval-mark": "Наличие метки утверждения",
+  "approval-mark-all": "Все",
+  "approval-mark-auto": "Только автоматически утвержденные",
+  "approval-mark-manual": "Только обработанные вручную",
+
+  "no-one-registration-request-found": "Не найдено ни одной заявки на регистрацию",
+
+  "registration-request": "Заявка на регистрацию",
+  "state": "Статус",
+  "reject-reason": "Причина отклонения",
+  "full-org-name": "Полное наименование",
+  "reject": "Отклонить",
+  "approve": "Утвердить",
+  "fill-reason": "Укажите причину",
+  "request-reject-reason": "Причина отклонения заявки",
+  "reject-request": "Отклонить заявку",
+  "by-state": "По состоянию",
+  "by-date": "По дате",
+  "by-country": "По стране"
+}

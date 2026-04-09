@@ -1,0 +1,34 @@
+{
+  "request-number": "注册申请编号",
+  "registration-request-number": "注册申请编号",
+  "create-date": "创建日期",
+  "request-state": "请购单状态",
+  "logo": "标志",
+  "full-name": "机构名称",
+  "short-name": "组织名称缩写",
+  "org-type": "组织类型",
+  "total-requests": "注册申请",
+  "total-requests-short": "注册申请",
+
+  "state-pending": "批准时",
+  "state-approved": "批准",
+
+  "approval-mark": "是否有批准标识",
+  "approval-mark-all": "所有",
+  "approval-mark-auto": "仅自动批准",
+  "approval-mark-manual": "仅人工处理",
+
+  "no-one-registration-request-found": "没有找到注册申请",
+  "registration-request": "申请注册",
+  "state": "申请情况",
+  "reject-reason": "拒绝理由",
+  "full-org-name": "组织全称",
+  "reject": "拒绝",
+  "approve": "批准",
+  "fill-reason": "指定原因",
+  "request-reject-reason": "拒绝原因",
+  "reject-request": "拒绝投标",
+  "by-state": "截至",
+  "by-date": "按日期筛选",
+  "by-country": "按国家划分"
+}
